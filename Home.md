@@ -8,7 +8,8 @@ Nothing here yet! Come back later.
 
 ## Journal Entries
 
-Nothing here yet! Come back later.
+- J1. [[Getting Started in BCB420|J1. Getting Started in BCB420]]
+
 
 ## About Me
 
