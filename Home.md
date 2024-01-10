@@ -9,6 +9,7 @@ Nothing here yet! Come back later.
 ## Journal Entries
 
 - J1. [[Getting Started in BCB420|J1. Getting Started in BCB420]]
+- J2. [[Pulling a Docker Image and Running it|J2. Pulling a Docker Image and Running it]]
 
 
 ## About Me
