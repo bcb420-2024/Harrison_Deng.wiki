@@ -9,3 +9,11 @@ Nothing here yet! Come back later.
 ## Journal Entries
 
 Nothing here yet! Come back later.
+
+## About Me
+
+My name is Harrison (Yunyang Deng). I'm a 4rth year Bioinformatics. I'm very passionate about all things big data ranging from computational biology, to machine learning and all the possible combinations of these. My previous research experiences mainly focused on single nucleotide polymorphisms and their associations with disease. I'm hoping to slowly broaden my horizons in terms of both experience and knowledge. I look forward to working with everybody!
+
+## Contact
+
+You can reach me at my email: yh.deng@mail.utoronto.ca
