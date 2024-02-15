@@ -12,6 +12,7 @@ Nothing here yet! Come back later.
 - J2. [[Pulling a Docker Image and Running it|J2. Pulling a Docker Image and Running it]]
 - J3. [[Creating a Docker Image and Using It|J3. Creating a Docker Image and Using It]]
 - J4. [[Dataset Selection for Assignment #1|J4. Dataset Selection for Assignment #1]]
+- J5. [[Assignment #1 Work Log|J5. Assignment #1 Work Log]]
 
 ## About Me
 
