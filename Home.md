@@ -11,6 +11,7 @@ Nothing here yet! Come back later.
 - J1. [[Getting Started in BCB420|J1. Getting Started in BCB420]]
 - J2. [[Pulling a Docker Image and Running it|J2. Pulling a Docker Image and Running it]]
 - J3. [[Creating a Docker Image and Using It|J3. Creating a Docker Image and Using It]]
+- J4. [[Dataset Selection for Assignment #1|J4. Dataset Selection for Assignment #1]]
 
 ## About Me
 
