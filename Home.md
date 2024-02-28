@@ -13,6 +13,7 @@ Nothing here yet! Come back later.
 - J3. [[Creating a Docker Image and Using It|J3. Creating a Docker Image and Using It]]
 - J4. [[Dataset Selection for Assignment #1|J4. Dataset Selection for Assignment #1]]
 - J5. [[Assignment #1 Work Log|J5. Assignment #1 Work Log]]
+- J6. [[Gene Annotation Sources Discover and Discussion|J6. Gene Annotation Sources Discovery and Discussion]]
 
 ## About Me
 
