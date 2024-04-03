@@ -12,8 +12,10 @@ Nothing here yet! Come back later.
 - J2. [[Pulling a Docker Image and Running it|J2. Pulling a Docker Image and Running it]]
 - J3. [[Creating a Docker Image and Using It|J3. Creating a Docker Image and Using It]]
 - J4. [[Dataset Selection for Assignment #1|J4. Dataset Selection for Assignment #1]]
-- J5. [[Assignment #1 Work Log|J5. Assignment #1 Work Log]]
+- J5. [[Assignment #1 Work Log|J5. Assignment #1: Gene Expression Normalization and General Cleaning]]
 - J6. [[Gene Annotation Sources Discover and Discussion|J6. Gene Annotation Sources Discovery and Discussion]]
+- J7. [[Assignment #2: Gene Expression Analysis|J7. Assignment #2: Gene Expression Analysis]]
+- J8. [[GSEA Analysis Practice|J8. GSEA Analysis Practice]]
 
 ## About Me
 
