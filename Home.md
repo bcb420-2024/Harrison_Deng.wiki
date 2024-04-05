@@ -15,7 +15,7 @@ Nothing here yet! Come back later.
 - J5. [[Assignment #1 Work Log|J5. Assignment #1: Gene Expression Normalization and General Cleaning]]
 - J6. [[Gene Annotation Sources Discover and Discussion|J6. Gene Annotation Sources Discovery and Discussion]]
 - J8. [[Assignment #2: Gene Expression Analysis|J8. Assignment #2: Gene Expression Analysis]]
-- J9. [[GSEA Analysis Practice|J9. GSEA Analysis Practice]]
+- J9. [[GSEA Analysis Practice|J10. GSEA Analysis Practice]]
 
 ## About Me
 
