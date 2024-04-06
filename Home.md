@@ -8,14 +8,14 @@ Nothing here yet! Come back later.
 
 ## Journal Entries
 
-- J1. [[Getting Started in BCB420|J1. Getting Started in BCB420]]
-- J2. [[Pulling a Docker Image and Running it|J2. Pulling a Docker Image and Running it]]
-- J3. [[Creating a Docker Image and Using It|J3. Creating a Docker Image and Using It]]
-- J4. [[Dataset Selection for Assignment #1|J4. Dataset Selection for Assignment #1]]
-- J5. [[Assignment #1 Work Log|J5. Assignment #1: Gene Expression Normalization and General Cleaning]]
-- J6. [[Gene Annotation Sources Discover and Discussion|J6. Gene Annotation Sources Discovery and Discussion]]
-- J8. [[Assignment #2: Gene Expression Analysis|J8. Assignment #2: Gene Expression Analysis]]
-- J9. [[GSEA Analysis Practice|J10. GSEA Analysis Practice]]
+- J1. [[Getting Started in BCB420|Getting Started in BCB420]]
+- J2. [[Pulling a Docker Image and Running it|Pulling a Docker Image and Running it]]
+- J3. [[Creating a Docker Image and Using It|Creating a Docker Image and Using It]]
+- J4. [[Dataset Selection for Assignment #1|Dataset Selection for Assignment #1]]
+- J5. [[Assignment #1 Work Log|Assignment #1: Gene Expression Normalization and General Cleaning]]
+- J6. [[Gene Annotation Sources Discover and Discussion|Gene Annotation Sources Discovery and Discussion]]
+- J8. [[Assignment #2: Gene Expression Analysis|Assignment #2: Gene Expression Analysis]]
+- J9. [[GSEA Analysis Practice|GSEA Analysis Practice]]
 
 ## About Me
 
