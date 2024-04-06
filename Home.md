@@ -16,6 +16,7 @@ Nothing here yet! Come back later.
 - J6. [[Gene Annotation Sources Discover and Discussion|Gene Annotation Sources Discovery and Discussion]]
 - J8. [[Assignment #2: Gene Expression Analysis|Assignment #2: Gene Expression Analysis]]
 - J9. [[GSEA Analysis Practice|GSEA Analysis Practice]]
+- J10. [[Assignment #3: GSEA Analysis on Gene Differential Expressions Results|Assignment #3: GSEA Analysis on Gene Differential Expressions Results]]
 
 ## About Me
 
