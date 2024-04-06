@@ -14,6 +14,7 @@ Nothing here yet! Come back later.
 - J4. [[Dataset Selection for Assignment #1|Dataset Selection for Assignment #1]]
 - J5. [[Assignment #1 Work Log|Assignment #1: Gene Expression Normalization and General Cleaning]]
 - J6. [[Gene Annotation Sources Discover and Discussion|Gene Annotation Sources Discovery and Discussion]]
+- J7. [[Learning the basics of G:Profiler|Learning the basics of G:Profiler]]
 - J8. [[Assignment #2: Gene Expression Analysis|Assignment #2: Gene Expression Analysis]]
 - J9. [[GSEA Analysis Practice|GSEA Analysis Practice]]
 - J10. [[Assignment #3: GSEA Analysis on Gene Differential Expressions Results|Assignment #3: GSEA Analysis on Gene Differential Expressions Results]]
