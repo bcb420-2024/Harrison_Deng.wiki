@@ -1,3 +1,5 @@
+# Procedure Summary
+
 The overall procedure for finishing the project involved the following parts
 
 1. Importing the data from the previous assignment in a non-intrusive and intuitive way.
@@ -8,7 +10,7 @@ The overall procedure for finishing the project involved the following parts
 6. Generate a list of genes for use with g:Profiler to perform over-representation analysis.
 7. Use g:Profiler to perform over-representation analysis.
 
-Problems and solutions for every step.
+# Problems and Solutions
 
 1. For importing the data, there were multiple approaches that were not discussed within the assignment itself due to efforts in limiting scope and topic. For example, one method would have been to simply export the dataframes necessary as spreadsheets and load them in assignment two. This approach would have been the cleanest, however, may have increased complexity in that some variables that were not worth completely exporting may need to be redefined and their values regenerated. The other option is to simply duplicate and extending the contents of the first assignment with the second. This would arguably result in a reduction in navigability and therefore, ultimately, readability as much of the previous content would need to be skipped past before reaching the new material. Finding specific pieces of information may also be harder. Lastly, and the option I went with, was essentially generating a `RData` file automatically at the start of a new document for this assignment and saving it. Furthermore, the document will check if the data is already loaded and skip the described generation process. I liked this method as it's a blend of both the first and second options lending to increased legibility and also including all data and functions generated and written in the first assignment. The negatives include bloated work environment due to potentially various large, unused pieces of data being loaded, as well as relying on correct pathing. These negatives were determined to be rather unimportant as the former won't be an issue for the actual submission as the exported version is being submitted, and the latter for similar reasoning.
 
